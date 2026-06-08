@@ -1,0 +1,105 @@
+/* Minimal personal site — narrow single column, serif, fast, no JS.
+   Aesthetic reference: patrickcollison.com / karpathy.ai / jiayuanm.com */
+
+:root {
+  --measure: 40rem;     /* reading width */
+  --ink:    #1a1a1a;
+  --muted:  #6b6b6b;
+  --link:   #2a66d9;
+  --rule:   #e6e6e1;
+  --bg:     #fdfdfc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink:   #e6e6e3;
+    --muted: #9a9a95;
+    --link:  #7aa2f7;
+    --rule:  #2c2c2a;
+    --bg:    #1a1a19;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 4.5rem 1.25rem 6rem;
+  font: 1.0625rem/1.65 Charter, "Bitstream Charter", "Iowan Old Style", Georgia, Cambria, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1 { font-size: 1.5rem; font-weight: 600; line-height: 1.25; margin: 0 0 0.4rem; }
+h2 { font-size: 1.2rem; font-weight: 600; line-height: 1.3; margin: 2rem 0 0.5rem; }
+p { margin: 0 0 1.1rem; }
+
+/* top navigation */
+nav {
+  margin-bottom: 3rem;
+  font-size: 0.95rem;
+}
+nav a {
+  margin-right: 1.25rem;
+  color: var(--muted);
+}
+nav a:hover { color: var(--ink); }
+
+/* homepage helpers */
+.muted { color: var(--muted); }
+.links a { margin-right: 1.1rem; }
+
+/* blog index */
+ul.posts { list-style: none; padding: 0; margin: 1.5rem 0; }
+ul.posts li {
+  display: flex;
+  gap: 1.1rem;
+  align-items: baseline;
+  margin-bottom: 0.55rem;
+}
+ul.posts time {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  min-width: 6.5rem;
+}
+
+/* posts */
+.post h1 { margin-bottom: 0.25rem; }
+.post .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.75rem; }
+.post img { max-width: 100%; height: auto; }
+.post pre {
+  overflow-x: auto;
+  padding: 0.9rem 1rem;
+  background: rgba(127,127,127,0.08);
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+blockquote {
+  margin: 0 0 1.1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--rule);
+  color: var(--muted);
+}
+
+.back { margin-top: 2.5rem; }
+
+footer {
+  margin-top: 4.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.85rem;
+}

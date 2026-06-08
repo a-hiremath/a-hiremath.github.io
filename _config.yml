@@ -1,0 +1,20 @@
+title: Aditya Hiremath
+description: Personal site of Aditya Hiremath.
+url: "https://a-hiremath.github.io"
+baseurl: ""
+
+# Blog posts live under /blog/YYYY/MM/DD/title/
+permalink: /blog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+
+# jekyll-feed: emit the RSS feed at /feed.xml
+feed:
+  path: feed.xml
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
