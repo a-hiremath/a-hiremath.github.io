@@ -1,20 +1,12 @@
-title: Aditya Hiremath
-description: Personal site of Aditya Hiremath.
+title: Hiremath Software
+description: Freelance software development by Aditya Hiremath.
 url: "https://a-hiremath.github.io"
 baseurl: ""
-
-# Blog posts live under /blog/YYYY/MM/DD/title/
-permalink: /blog/:year/:month/:day/:title/
-
-plugins:
-  - jekyll-feed
-
-# jekyll-feed: emit the RSS feed at /feed.xml
-feed:
-  path: feed.xml
-
+plugins: []
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
+  - blog.html
+  - _posts

@@ -1,35 +1,11 @@
-# a-hiremath.github.io
+# Hiremath Software
 
-Personal site. Minimal [Jekyll](https://jekyllrb.com/), built and served by GitHub
-Pages at <https://a-hiremath.github.io/>.
+Public website for freelance software services operated by Aditya Hiremath.
+Hosted on GitHub Pages at https://a-hiremath.github.io/.
 
-## Layout
+- `index.html`: services, project process, starting price in USD, and contact.
+- `policies.html`: terms, cancellation/refunds, and privacy.
+- `assets/`: responsive CSS and SVG favicon; no JavaScript or analytics.
+- `_config.yml`: GitHub Pages configuration. Historical blog content is excluded from publication.
 
-| Path                      | What it is                                        |
-| ------------------------- | ------------------------------------------------- |
-| `index.html`              | Homepage                                          |
-| `blog.html`               | Blog index (served at `/blog/`)                   |
-| `_posts/YYYY-MM-DD-x.md`  | Blog posts (Markdown + front matter)              |
-| `_layouts/`               | Page templates (`default`, `post`)                |
-| `assets/style.css`        | All styling (no JS, no framework)                 |
-| `_config.yml`             | Site config                                       |
-
-## Writing a post
-
-Add a Markdown file to `_posts/` named `YYYY-MM-DD-some-title.md`:
-
-```markdown
----
-layout: post
-title: "Your title"
----
-
-Your words here.
-```
-
-Commit and push to `main`; GitHub Pages rebuilds automatically (~1 min).
-
-## Custom domain (later)
-
-Add a `CNAME` file containing the domain, point the DNS at GitHub Pages, and
-set the domain under Settings → Pages.
+Commit and push to main to rebuild GitHub Pages. Preview with `python3 -m http.server`.
