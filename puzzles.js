@@ -1,485 +1,5 @@
 window.CROSSWORD_PUZZLES = [
   {
-    "id": "2026-12-21",
-    "date": "Monday, December 21, 2026",
-    "shortDate": "Mon, Dec 21",
-    "author": "Alessandro Zamora",
-    "editor": "Will Shortz",
-    "dayOfWeek": "Monday",
-    "rows": 15,
-    "cols": 15,
-    "grid": [
-      "SLABS.ARTY.TWIN",
-      "PEDRO.SEEP.AHOY",
-      "LEVEL.TSAR.KING",
-      "AREWETHEREYET..",
-      "TAR..AMA.SUPERB",
-      "STBERNARD.PILAF",
-      "...LAD.COW.TIFF",
-      ".AREWETHEREYET.",
-      "EXEC.MIC.AGO...",
-      "WEDTO.PERSONAGE",
-      "ELBOWS.NES..NON",
-      "..AREWETHEREYET",
-      "OKRA.IDEA.AROSE",
-      "RIOT.SIRS.MINOR",
-      "BANE.SESH.PEEKS"
-    ],
-    "circled": [],
-    "clues": {
-      "across": [
-        {
-          "num": 1,
-          "clue": "Big chunks of concrete",
-          "answer": "SLABS",
-          "len": 5
-        },
-        {
-          "num": 6,
-          "clue": "Creative in a snooty way",
-          "answer": "ARTY",
-          "len": 4
-        },
-        {
-          "num": 10,
-          "clue": "Small mattress size",
-          "answer": "TWIN",
-          "len": 4
-        },
-        {
-          "num": 14,
-          "clue": "Actor Pascal of “The Last of Us”",
-          "answer": "PEDRO",
-          "len": 5
-        },
-        {
-          "num": 15,
-          "clue": "Ooze",
-          "answer": "SEEP",
-          "len": 4
-        },
-        {
-          "num": 16,
-          "clue": "Sailor’s greeting",
-          "answer": "AHOY",
-          "len": 4
-        },
-        {
-          "num": 17,
-          "clue": "Video game segment",
-          "answer": "LEVEL",
-          "len": 5
-        },
-        {
-          "num": 18,
-          "clue": "Long-past Russian ruler",
-          "answer": "TSAR",
-          "len": 4
-        },
-        {
-          "num": 19,
-          "clue": "Large mattress size",
-          "answer": "KING",
-          "len": 4
-        },
-        {
-          "num": 20,
-          "clue": "Mildly annoying question on a road trip",
-          "answer": "AREWETHEREYET",
-          "len": 13
-        },
-        {
-          "num": 23,
-          "clue": "Preservative used on railroad ties",
-          "answer": "TAR",
-          "len": 3
-        },
-        {
-          "num": 24,
-          "clue": "Physicians’ org.",
-          "answer": "AMA",
-          "len": 3
-        },
-        {
-          "num": 25,
-          "clue": "Exceptional",
-          "answer": "SUPERB",
-          "len": 6
-        },
-        {
-          "num": 28,
-          "clue": "Breed of the dog Beethoven in the 1992 film “Beethoven”",
-          "answer": "STBERNARD",
-          "len": 9
-        },
-        {
-          "num": 32,
-          "clue": "Rice dish prepared with broth",
-          "answer": "PILAF",
-          "len": 5
-        },
-        {
-          "num": 33,
-          "clue": "Male counterpart of a lass",
-          "answer": "LAD",
-          "len": 3
-        },
-        {
-          "num": 34,
-          "clue": "Bull’s mate",
-          "answer": "COW",
-          "len": 3
-        },
-        {
-          "num": 36,
-          "clue": "Petty quarrel",
-          "answer": "TIFF",
-          "len": 4
-        },
-        {
-          "num": 37,
-          "clue": "Fairly annoying question on a road trip",
-          "answer": "AREWETHEREYET",
-          "len": 13
-        },
-        {
-          "num": 41,
-          "clue": "Business V.I.P.",
-          "answer": "EXEC",
-          "len": 4
-        },
-        {
-          "num": 42,
-          "clue": "Aid for an M.C.",
-          "answer": "MIC",
-          "len": 3
-        },
-        {
-          "num": 43,
-          "clue": "Word after “Four score and seven years”",
-          "answer": "AGO",
-          "len": 3
-        },
-        {
-          "num": 44,
-          "clue": "Dead set on, as a plan",
-          "answer": "WEDTO",
-          "len": 5
-        },
-        {
-          "num": 46,
-          "clue": "Someone of rank or distinction",
-          "answer": "PERSONAGE",
-          "len": 9
-        },
-        {
-          "num": 51,
-          "clue": "Pasta alternatives to shells or wagon wheels",
-          "answer": "ELBOWS",
-          "len": 6
-        },
-        {
-          "num": 53,
-          "clue": "The Legend of Zelda console, for short",
-          "answer": "NES",
-          "len": 3
-        },
-        {
-          "num": 54,
-          "clue": "Prefix with believer or binary",
-          "answer": "NON",
-          "len": 3
-        },
-        {
-          "num": 55,
-          "clue": "VERY annoying question on a road trip",
-          "answer": "AREWETHEREYET",
-          "len": 13
-        },
-        {
-          "num": 59,
-          "clue": "Gumbo vegetable",
-          "answer": "OKRA",
-          "len": 4
-        },
-        {
-          "num": 61,
-          "clue": "What every invention starts out as",
-          "answer": "IDEA",
-          "len": 4
-        },
-        {
-          "num": 62,
-          "clue": "Came up, as a problem",
-          "answer": "AROSE",
-          "len": 5
-        },
-        {
-          "num": 63,
-          "clue": "Hilarious sort",
-          "answer": "RIOT",
-          "len": 4
-        },
-        {
-          "num": 64,
-          "clue": "The Knights of the Round Table, e.g.",
-          "answer": "SIRS",
-          "len": 4
-        },
-        {
-          "num": 65,
-          "clue": "Child, legally",
-          "answer": "MINOR",
-          "len": 5
-        },
-        {
-          "num": 66,
-          "clue": "___ of one’s existence",
-          "answer": "BANE",
-          "len": 4
-        },
-        {
-          "num": 67,
-          "clue": "Time dedicated to an activity, in brief",
-          "answer": "SESH",
-          "len": 4
-        },
-        {
-          "num": 68,
-          "clue": "Gets an early look at the gifts, say",
-          "answer": "PEEKS",
-          "len": 5
-        }
-      ],
-      "down": [
-        {
-          "num": 1,
-          "clue": "Sounds of water balloons",
-          "answer": "SPLATS",
-          "len": 6
-        },
-        {
-          "num": 2,
-          "clue": "Ogle",
-          "answer": "LEERAT",
-          "len": 6
-        },
-        {
-          "num": 3,
-          "clue": "Quickly or slickly, but not prickly",
-          "answer": "ADVERB",
-          "len": 6
-        },
-        {
-          "num": 4,
-          "clue": "Cold ___ (kind of coffee … or a beer)",
-          "answer": "BREW",
-          "len": 4
-        },
-        {
-          "num": 5,
-          "clue": "Shoe part",
-          "answer": "SOLE",
-          "len": 4
-        },
-        {
-          "num": 6,
-          "clue": "Ailment affecting the airways",
-          "answer": "ASTHMA",
-          "len": 6
-        },
-        {
-          "num": 7,
-          "clue": "Jet Propulsion Laboratory and the Broad Institute, for two",
-          "answer": "RESEARCHCENTERS",
-          "len": 15
-        },
-        {
-          "num": 8,
-          "clue": "Rip, as wrapping paper",
-          "answer": "TEAR",
-          "len": 4
-        },
-        {
-          "num": 9,
-          "clue": "Belgian battle site of W.W. I",
-          "answer": "YPRES",
-          "len": 5
-        },
-        {
-          "num": 10,
-          "clue": "Show some compassion toward",
-          "answer": "TAKEPITYON",
-          "len": 10
-        },
-        {
-          "num": 11,
-          "clue": "Fib for the sake of courtesy, maybe",
-          "answer": "WHITELIE",
-          "len": 8
-        },
-        {
-          "num": 12,
-          "clue": "Charged particle",
-          "answer": "ION",
-          "len": 3
-        },
-        {
-          "num": 13,
-          "clue": "Big Apple N.F.L. team, on scoreboards",
-          "answer": "NYG",
-          "len": 3
-        },
-        {
-          "num": 21,
-          "clue": "Two-seated bicycle",
-          "answer": "TANDEM",
-          "len": 6
-        },
-        {
-          "num": 22,
-          "clue": "“Indeedy!”",
-          "answer": "YUP",
-          "len": 3
-        },
-        {
-          "num": 26,
-          "clue": "Natural form of transport that purportedly brought lemurs’ ancestors to Madagascar",
-          "answer": "RAFT",
-          "len": 4
-        },
-        {
-          "num": 27,
-          "clue": "Closest member of one’s clique, in brief",
-          "answer": "BFF",
-          "len": 3
-        },
-        {
-          "num": 29,
-          "clue": "Voters, collectively",
-          "answer": "ELECTORATE",
-          "len": 10
-        },
-        {
-          "num": 30,
-          "clue": "Unmasked, as emotion",
-          "answer": "RAW",
-          "len": 3
-        },
-        {
-          "num": 31,
-          "clue": "Hoofed forest female",
-          "answer": "DOE",
-          "len": 3
-        },
-        {
-          "num": 35,
-          "clue": "Fish with a “cleaner” variety that eats parasites off the skin of other fish",
-          "answer": "WRASSE",
-          "len": 6
-        },
-        {
-          "num": 37,
-          "clue": "Skating jump",
-          "answer": "AXEL",
-          "len": 4
-        },
-        {
-          "num": 38,
-          "clue": "Frozen pizza brand named for a German W.W. I flying ace",
-          "answer": "REDBARON",
-          "len": 8
-        },
-        {
-          "num": 39,
-          "clue": "Helpful suggestion",
-          "answer": "TIP",
-          "len": 3
-        },
-        {
-          "num": 40,
-          "clue": "Id’s partner, to Freud",
-          "answer": "EGO",
-          "len": 3
-        },
-        {
-          "num": 41,
-          "clue": "Ram’s mate",
-          "answer": "EWE",
-          "len": 3
-        },
-        {
-          "num": 45,
-          "clue": "“You ___ me big time!”",
-          "answer": "OWE",
-          "len": 3
-        },
-        {
-          "num": 47,
-          "clue": "Discuss again",
-          "answer": "REHASH",
-          "len": 6
-        },
-        {
-          "num": 48,
-          "clue": "“Who wants to volunteer?”",
-          "answer": "ANYONE",
-          "len": 6
-        },
-        {
-          "num": 49,
-          "clue": "Proceeds in an acceptable fashion",
-          "answer": "GOESOK",
-          "len": 6
-        },
-        {
-          "num": 50,
-          "clue": "Comes in",
-          "answer": "ENTERS",
-          "len": 6
-        },
-        {
-          "num": 52,
-          "clue": "___ Miss (hot chocolate brand)",
-          "answer": "SWISS",
-          "len": 5
-        },
-        {
-          "num": 56,
-          "clue": "Actress Falco of “The Sopranos”",
-          "answer": "EDIE",
-          "len": 4
-        },
-        {
-          "num": 57,
-          "clue": "A.D.A.-compliant building feature",
-          "answer": "RAMP",
-          "len": 4
-        },
-        {
-          "num": 58,
-          "clue": "Lakeside Pennsylvania city",
-          "answer": "ERIE",
-          "len": 4
-        },
-        {
-          "num": 59,
-          "clue": "Ball",
-          "answer": "ORB",
-          "len": 3
-        },
-        {
-          "num": 60,
-          "clue": "Optima automaker",
-          "answer": "KIA",
-          "len": 3
-        }
-      ]
-    },
-    "subtitle": "Monday, December 21, 2026",
-    "note": "Theme: “ARE WE THERE YET?” repeated three times across the grid, escalating from mildly annoying (20A) to fairly annoying (37A) to VERY annoying (55A)."
-  },
-  {
     "id": "2026-12-14",
     "date": "Monday, December 14, 2026",
     "shortDate": "Mon, Dec 14",
@@ -1049,5 +569,485 @@ window.CROSSWORD_PUZZLES = [
     },
     "subtitle": "Monday, December 14, 2026",
     "note": "Theme: The 18 circled letters spell FA-LA-LA-LA-LA, LA-LA-LA-LA — revealed by 35-Across, DECK THE HALLS."
+  },
+  {
+    "id": "2026-12-21",
+    "date": "Monday, December 21, 2026",
+    "shortDate": "Mon, Dec 21",
+    "author": "Alessandro Zamora",
+    "editor": "Will Shortz",
+    "dayOfWeek": "Monday",
+    "rows": 15,
+    "cols": 15,
+    "grid": [
+      "SLABS.ARTY.TWIN",
+      "PEDRO.SEEP.AHOY",
+      "LEVEL.TSAR.KING",
+      "AREWETHEREYET..",
+      "TAR..AMA.SUPERB",
+      "STBERNARD.PILAF",
+      "...LAD.COW.TIFF",
+      ".AREWETHEREYET.",
+      "EXEC.MIC.AGO...",
+      "WEDTO.PERSONAGE",
+      "ELBOWS.NES..NON",
+      "..AREWETHEREYET",
+      "OKRA.IDEA.AROSE",
+      "RIOT.SIRS.MINOR",
+      "BANE.SESH.PEEKS"
+    ],
+    "circled": [],
+    "clues": {
+      "across": [
+        {
+          "num": 1,
+          "clue": "Big chunks of concrete",
+          "answer": "SLABS",
+          "len": 5
+        },
+        {
+          "num": 6,
+          "clue": "Creative in a snooty way",
+          "answer": "ARTY",
+          "len": 4
+        },
+        {
+          "num": 10,
+          "clue": "Small mattress size",
+          "answer": "TWIN",
+          "len": 4
+        },
+        {
+          "num": 14,
+          "clue": "Actor Pascal of “The Last of Us”",
+          "answer": "PEDRO",
+          "len": 5
+        },
+        {
+          "num": 15,
+          "clue": "Ooze",
+          "answer": "SEEP",
+          "len": 4
+        },
+        {
+          "num": 16,
+          "clue": "Sailor’s greeting",
+          "answer": "AHOY",
+          "len": 4
+        },
+        {
+          "num": 17,
+          "clue": "Video game segment",
+          "answer": "LEVEL",
+          "len": 5
+        },
+        {
+          "num": 18,
+          "clue": "Long-past Russian ruler",
+          "answer": "TSAR",
+          "len": 4
+        },
+        {
+          "num": 19,
+          "clue": "Large mattress size",
+          "answer": "KING",
+          "len": 4
+        },
+        {
+          "num": 20,
+          "clue": "Mildly annoying question on a road trip",
+          "answer": "AREWETHEREYET",
+          "len": 13
+        },
+        {
+          "num": 23,
+          "clue": "Preservative used on railroad ties",
+          "answer": "TAR",
+          "len": 3
+        },
+        {
+          "num": 24,
+          "clue": "Physicians’ org.",
+          "answer": "AMA",
+          "len": 3
+        },
+        {
+          "num": 25,
+          "clue": "Exceptional",
+          "answer": "SUPERB",
+          "len": 6
+        },
+        {
+          "num": 28,
+          "clue": "Breed of the dog Beethoven in the 1992 film “Beethoven”",
+          "answer": "STBERNARD",
+          "len": 9
+        },
+        {
+          "num": 32,
+          "clue": "Rice dish prepared with broth",
+          "answer": "PILAF",
+          "len": 5
+        },
+        {
+          "num": 33,
+          "clue": "Male counterpart of a lass",
+          "answer": "LAD",
+          "len": 3
+        },
+        {
+          "num": 34,
+          "clue": "Bull’s mate",
+          "answer": "COW",
+          "len": 3
+        },
+        {
+          "num": 36,
+          "clue": "Petty quarrel",
+          "answer": "TIFF",
+          "len": 4
+        },
+        {
+          "num": 37,
+          "clue": "Fairly annoying question on a road trip",
+          "answer": "AREWETHEREYET",
+          "len": 13
+        },
+        {
+          "num": 41,
+          "clue": "Business V.I.P.",
+          "answer": "EXEC",
+          "len": 4
+        },
+        {
+          "num": 42,
+          "clue": "Aid for an M.C.",
+          "answer": "MIC",
+          "len": 3
+        },
+        {
+          "num": 43,
+          "clue": "Word after “Four score and seven years”",
+          "answer": "AGO",
+          "len": 3
+        },
+        {
+          "num": 44,
+          "clue": "Dead set on, as a plan",
+          "answer": "WEDTO",
+          "len": 5
+        },
+        {
+          "num": 46,
+          "clue": "Someone of rank or distinction",
+          "answer": "PERSONAGE",
+          "len": 9
+        },
+        {
+          "num": 51,
+          "clue": "Pasta alternatives to shells or wagon wheels",
+          "answer": "ELBOWS",
+          "len": 6
+        },
+        {
+          "num": 53,
+          "clue": "The Legend of Zelda console, for short",
+          "answer": "NES",
+          "len": 3
+        },
+        {
+          "num": 54,
+          "clue": "Prefix with believer or binary",
+          "answer": "NON",
+          "len": 3
+        },
+        {
+          "num": 55,
+          "clue": "VERY annoying question on a road trip",
+          "answer": "AREWETHEREYET",
+          "len": 13
+        },
+        {
+          "num": 59,
+          "clue": "Gumbo vegetable",
+          "answer": "OKRA",
+          "len": 4
+        },
+        {
+          "num": 61,
+          "clue": "What every invention starts out as",
+          "answer": "IDEA",
+          "len": 4
+        },
+        {
+          "num": 62,
+          "clue": "Came up, as a problem",
+          "answer": "AROSE",
+          "len": 5
+        },
+        {
+          "num": 63,
+          "clue": "Hilarious sort",
+          "answer": "RIOT",
+          "len": 4
+        },
+        {
+          "num": 64,
+          "clue": "The Knights of the Round Table, e.g.",
+          "answer": "SIRS",
+          "len": 4
+        },
+        {
+          "num": 65,
+          "clue": "Child, legally",
+          "answer": "MINOR",
+          "len": 5
+        },
+        {
+          "num": 66,
+          "clue": "___ of one’s existence",
+          "answer": "BANE",
+          "len": 4
+        },
+        {
+          "num": 67,
+          "clue": "Time dedicated to an activity, in brief",
+          "answer": "SESH",
+          "len": 4
+        },
+        {
+          "num": 68,
+          "clue": "Gets an early look at the gifts, say",
+          "answer": "PEEKS",
+          "len": 5
+        }
+      ],
+      "down": [
+        {
+          "num": 1,
+          "clue": "Sounds of water balloons",
+          "answer": "SPLATS",
+          "len": 6
+        },
+        {
+          "num": 2,
+          "clue": "Ogle",
+          "answer": "LEERAT",
+          "len": 6
+        },
+        {
+          "num": 3,
+          "clue": "Quickly or slickly, but not prickly",
+          "answer": "ADVERB",
+          "len": 6
+        },
+        {
+          "num": 4,
+          "clue": "Cold ___ (kind of coffee … or a beer)",
+          "answer": "BREW",
+          "len": 4
+        },
+        {
+          "num": 5,
+          "clue": "Shoe part",
+          "answer": "SOLE",
+          "len": 4
+        },
+        {
+          "num": 6,
+          "clue": "Ailment affecting the airways",
+          "answer": "ASTHMA",
+          "len": 6
+        },
+        {
+          "num": 7,
+          "clue": "Jet Propulsion Laboratory and the Broad Institute, for two",
+          "answer": "RESEARCHCENTERS",
+          "len": 15
+        },
+        {
+          "num": 8,
+          "clue": "Rip, as wrapping paper",
+          "answer": "TEAR",
+          "len": 4
+        },
+        {
+          "num": 9,
+          "clue": "Belgian battle site of W.W. I",
+          "answer": "YPRES",
+          "len": 5
+        },
+        {
+          "num": 10,
+          "clue": "Show some compassion toward",
+          "answer": "TAKEPITYON",
+          "len": 10
+        },
+        {
+          "num": 11,
+          "clue": "Fib for the sake of courtesy, maybe",
+          "answer": "WHITELIE",
+          "len": 8
+        },
+        {
+          "num": 12,
+          "clue": "Charged particle",
+          "answer": "ION",
+          "len": 3
+        },
+        {
+          "num": 13,
+          "clue": "Big Apple N.F.L. team, on scoreboards",
+          "answer": "NYG",
+          "len": 3
+        },
+        {
+          "num": 21,
+          "clue": "Two-seated bicycle",
+          "answer": "TANDEM",
+          "len": 6
+        },
+        {
+          "num": 22,
+          "clue": "“Indeedy!”",
+          "answer": "YUP",
+          "len": 3
+        },
+        {
+          "num": 26,
+          "clue": "Natural form of transport that purportedly brought lemurs’ ancestors to Madagascar",
+          "answer": "RAFT",
+          "len": 4
+        },
+        {
+          "num": 27,
+          "clue": "Closest member of one’s clique, in brief",
+          "answer": "BFF",
+          "len": 3
+        },
+        {
+          "num": 29,
+          "clue": "Voters, collectively",
+          "answer": "ELECTORATE",
+          "len": 10
+        },
+        {
+          "num": 30,
+          "clue": "Unmasked, as emotion",
+          "answer": "RAW",
+          "len": 3
+        },
+        {
+          "num": 31,
+          "clue": "Hoofed forest female",
+          "answer": "DOE",
+          "len": 3
+        },
+        {
+          "num": 35,
+          "clue": "Fish with a “cleaner” variety that eats parasites off the skin of other fish",
+          "answer": "WRASSE",
+          "len": 6
+        },
+        {
+          "num": 37,
+          "clue": "Skating jump",
+          "answer": "AXEL",
+          "len": 4
+        },
+        {
+          "num": 38,
+          "clue": "Frozen pizza brand named for a German W.W. I flying ace",
+          "answer": "REDBARON",
+          "len": 8
+        },
+        {
+          "num": 39,
+          "clue": "Helpful suggestion",
+          "answer": "TIP",
+          "len": 3
+        },
+        {
+          "num": 40,
+          "clue": "Id’s partner, to Freud",
+          "answer": "EGO",
+          "len": 3
+        },
+        {
+          "num": 41,
+          "clue": "Ram’s mate",
+          "answer": "EWE",
+          "len": 3
+        },
+        {
+          "num": 45,
+          "clue": "“You ___ me big time!”",
+          "answer": "OWE",
+          "len": 3
+        },
+        {
+          "num": 47,
+          "clue": "Discuss again",
+          "answer": "REHASH",
+          "len": 6
+        },
+        {
+          "num": 48,
+          "clue": "“Who wants to volunteer?”",
+          "answer": "ANYONE",
+          "len": 6
+        },
+        {
+          "num": 49,
+          "clue": "Proceeds in an acceptable fashion",
+          "answer": "GOESOK",
+          "len": 6
+        },
+        {
+          "num": 50,
+          "clue": "Comes in",
+          "answer": "ENTERS",
+          "len": 6
+        },
+        {
+          "num": 52,
+          "clue": "___ Miss (hot chocolate brand)",
+          "answer": "SWISS",
+          "len": 5
+        },
+        {
+          "num": 56,
+          "clue": "Actress Falco of “The Sopranos”",
+          "answer": "EDIE",
+          "len": 4
+        },
+        {
+          "num": 57,
+          "clue": "A.D.A.-compliant building feature",
+          "answer": "RAMP",
+          "len": 4
+        },
+        {
+          "num": 58,
+          "clue": "Lakeside Pennsylvania city",
+          "answer": "ERIE",
+          "len": 4
+        },
+        {
+          "num": 59,
+          "clue": "Ball",
+          "answer": "ORB",
+          "len": 3
+        },
+        {
+          "num": 60,
+          "clue": "Optima automaker",
+          "answer": "KIA",
+          "len": 3
+        }
+      ]
+    },
+    "subtitle": "Monday, December 21, 2026",
+    "note": "Theme: “ARE WE THERE YET?” repeated three times across the grid, escalating from mildly annoying (20A) to fairly annoying (37A) to VERY annoying (55A)."
   }
 ];

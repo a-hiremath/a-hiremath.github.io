@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <canvas id="confettiCanvas" aria-hidden="true"></canvas>
@@ -29,7 +29,7 @@
         </span>
         <div class="brand-text">
           <h1>The Crossword</h1>
-          <p class="byline" id="puzzleByline">Monday, December 21, 2026 · By Alessandro Zamora</p>
+          <p class="byline" id="puzzleByline">Monday, December 14, 2026 · By Mike Graczyk</p>
         </div>
       </div>
       <div class="puzzle-switcher" id="puzzleSwitcher" role="tablist" aria-label="Choose puzzle"></div>
@@ -160,8 +160,8 @@
           </button>
           <div class="clue-bar-main" id="clueBarMain" title="Tap to flip Across / Down · Swipe left/right for clues">
             <span class="clue-badge" id="activeClueNum">1A</span>
-            <span class="clue-bar-text" id="activeClueText">Big chunks of concrete</span>
-            <span class="clue-len-badge" id="activeClueLen">5</span>
+            <span class="clue-bar-text" id="activeClueText">“Waterloo” group</span>
+            <span class="clue-len-badge" id="activeClueLen">4</span>
           </div>
           <button type="button" class="clue-nav-btn mobile-only" id="mobileCluesBtn" aria-label="All clues" title="Browse all clues">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1.2" fill="currentColor"/><circle cx="4" cy="12" r="1.2" fill="currentColor"/><circle cx="4" cy="18" r="1.2" fill="currentColor"/></svg>
@@ -247,8 +247,8 @@
       <div class="sheet-handle" aria-hidden="true"></div>
       <div class="sheet-head">
         <div>
-          <strong id="sheetPuzzleTitle">Monday, December 21, 2026</strong>
-          <div class="sheet-sub" id="sheetPuzzleMeta">By Alessandro Zamora · Ed. Will Shortz · 0% filled</div>
+          <strong id="sheetPuzzleTitle">Monday, December 14, 2026</strong>
+          <div class="sheet-sub" id="sheetPuzzleMeta">By Mike Graczyk · Ed. Will Shortz · 0% filled</div>
         </div>
         <button type="button" class="btn-icon-close" data-close-modal="mobileToolsSheet" aria-label="Close">✕</button>
       </div>
@@ -474,7 +474,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="puzzles.js"></script>
-  <script src="app.js"></script>
+  <script src="puzzles.js?v=2"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
