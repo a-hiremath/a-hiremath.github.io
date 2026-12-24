@@ -1,1 +1,480 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hiremath Software — Freelance software development</title><meta name="description" content="Freelance websites, workflow automation, and custom software by Aditya Hiremath. Clear project scopes and practical handoffs."><link rel="stylesheet" href="/assets/style.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="wrap"><a class="brand" href="/"><span class="mark">h.</span>Hiremath Software</a><nav aria-label="Main navigation"><a href="/#services">Services</a><a href="/#process">Process</a><a href="/#contact">Get in touch ↗</a></nav></header><main id="main"><section class="hero wrap"><div><p class="eyebrow">INDEPENDENT SOFTWARE DEVELOPMENT</p><h1>Good software.<br><em>Less friction.</em></h1><p class="lead">Websites, useful tools, and automation that takes repetitive work off your plate.</p><p>Freelance development by Aditya Hiremath. A clear scope, a working deliverable, and the source code to build on.</p><a class="button" href="mailto:enviable_quiver230@simplelogin.com?subject=Software%20project%20inquiry">Tell me what you need <span>↗</span></a><p class="note">Small projects from $275 USD · Remote delivery</p></div><div class="workflow" aria-label="An example workflow from raw data to a usable result"><div class="panel-top"><span>FROM REPETITIVE TO REPEATABLE</span><span>01 / 03</span></div><div class="flow-row"><span class="number">01</span><div><small>THE INPUT</small><strong>Files. Forms. APIs.</strong></div><span>↓</span></div><div class="flow-row active"><span class="number">02</span><div><small>THE SOFTWARE</small><strong>A tool that connects the dots.</strong></div><span>↓</span></div><div class="flow-row"><span class="number">03</span><div><small>THE RESULT</small><strong>Something you can use.</strong></div><span>✓</span></div><p class="panel-caption">Example workflow · Built around your project</p></div></section><section id="services" class="wrap section"><p class="eyebrow">WHAT I CAN HELP WITH</p><h2>Make the next thing work.</h2><div class="service"><span>01</span><h3>Websites & repairs</h3><p>Landing pages, responsive layouts, frontend fixes, and integrations. Turn a clear brief into a website that works on desktop and mobile.</p></div><div class="service"><span>02</span><h3>Workflow automation</h3><p>Python scripts, spreadsheet workflows, and authorized API integrations. Connect tools and reduce the steps you repeat.</p></div><div class="service"><span>03</span><h3>Custom tools & data</h3><p>Small applications, command-line tools, data cleanup, and developer utilities. Focused software for a specific job.</p></div></section><section id="process" class="section process"><div class="wrap"><p class="eyebrow">A SIMPLE WAY TO WORK</p><h2>Clear from the first conversation.</h2><div class="steps"><article><span>01 / Define</span><h3>Agree on the outcome.</h3><p>Send the problem and any relevant examples. We agree on the scope, price, timeline, and acceptance criteria in writing before work starts.</p></article><article><span>02 / Build</span><h3>Make it practical.</h3><p>I develop and test against the agreed scope. AI tools may assist with development; deliverables are checked before handoff.</p></article><article><span>03 / Deliver</span><h3>Leave you with the tools.</h3><p>Receive the agreed deliverable, source code, and setup instructions. Any ongoing support is scoped separately.</p></article></div></div></section><section id="contact" class="wrap section contact"><div><p class="eyebrow">LET’S START WITH THE PROBLEM</p><h2>What needs<br><em>to work better?</em></h2><p>Tell me what you’re trying to do, your deadline, and what a successful result looks like.</p><a class="email" href="mailto:enviable_quiver230@simplelogin.com">enviable_quiver230@simplelogin.com ↗</a></div><aside><h3>Small scope. Clear price.</h3><p>Projects start at $275 USD. The final quote depends on the work and is agreed before you pay.</p><p>Independent freelance services, delivered remotely from the United States.</p><a href="/policies.html">Read the project policies →</a></aside></section></main><footer class="wrap"><p>© 2026 Hiremath Software<br><small>Freelance software services operated by Aditya Hiremath.</small></p><a href="/policies.html">Terms, refunds & privacy ↗</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>The Crossword — NYT Monday Edition</title>
+  <meta name="description" content="Play Monday's New York Times Crossword solo or live together on mobile and desktop.">
+  <meta property="og:title" content="The Crossword — Play Together">
+  <meta property="og:description" content="Monday's NYT Crossword — built for mobile & desktop with live co-op.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Desktop Masthead / Slim Mobile App Header -->
+  <header class="masthead">
+    <div class="masthead-left">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span><span class="bm-y"></span><span class="bm-k"></span>
+          <span class="bm-b"></span><span class="bm-b"></span><span class="bm-b"></span>
+          <span class="bm-k"></span><span></span><span></span>
+        </span>
+        <div class="brand-text">
+          <h1>The Crossword</h1>
+          <p class="byline" id="puzzleByline">Monday, December 21, 2026 · By Alessandro Zamora</p>
+        </div>
+      </div>
+      <div class="puzzle-switcher" id="puzzleSwitcher" role="tablist" aria-label="Choose puzzle"></div>
+    </div>
+
+    <div class="masthead-right">
+      <div class="player-chips" id="playerChips" aria-label="Connected players"></div>
+
+      <button type="button" class="btn btn-timer" id="timerBtn" title="Pause / Resume timer">
+        <svg class="icon" id="timerIconPause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+        <svg class="icon hidden" id="timerIconPlay" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+        <span class="timer-val" id="timerDisplay">00:00</span>
+      </button>
+
+      <div class="progress-pill" id="progressPill" title="Squares filled">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <span id="progressText">0%</span>
+      </div>
+
+      <!-- Mobile-only quick tools in top bar -->
+      <button type="button" class="btn btn-icon-pill mobile-flex" id="mobilePencilBtn" aria-pressed="false" aria-label="Pencil mode" title="Pencil mode">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+      </button>
+
+      <button type="button" class="btn btn-coop" id="coopBtn" title="Play live with friends">
+        <span class="coop-dot" id="coopDot"></span>
+        <span class="coop-label" id="coopBtnLabel">Co-op</span>
+      </button>
+
+      <button type="button" class="btn btn-icon-pill mobile-flex" id="mobileToolsBtn" aria-label="Check, Reveal & Settings" title="Tools & Settings">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><line x1="4.93" y1="4.93" x2="9.17" y2="9.17"/><line x1="14.83" y1="14.83" x2="19.07" y2="19.07"/><line x1="14.83" y1="9.17" x2="19.07" y2="4.93"/><line x1="4.93" y1="19.07" x2="9.17" y2="14.83"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Desktop Toolbar (NYT Controls) -->
+  <nav class="toolbar" aria-label="Puzzle controls">
+    <div class="toolbar-group">
+      <button type="button" class="tool-btn" id="pencilBtn" aria-pressed="false" title="Pencil mode (shortcut: .)">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>
+        <span>Pencil</span>
+      </button>
+      <button type="button" class="tool-btn" id="autocheckBtn" aria-pressed="false" title="Instantly mark correct & wrong letters">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span>Autocheck</span>
+      </button>
+    </div>
+
+    <div class="toolbar-group">
+      <div class="dropdown">
+        <button type="button" class="tool-btn" id="checkMenuBtn" aria-haspopup="true" aria-expanded="false">
+          <span>Check</span>
+          <svg class="chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+        </button>
+        <div class="dropdown-menu" id="checkMenu" role="menu">
+          <button type="button" data-action="check-square" role="menuitem">Check Square</button>
+          <button type="button" data-action="check-word" role="menuitem">Check Word</button>
+          <button type="button" data-action="check-puzzle" role="menuitem">Check Puzzle</button>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <button type="button" class="tool-btn" id="revealMenuBtn" aria-haspopup="true" aria-expanded="false">
+          <span>Reveal</span>
+          <svg class="chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+        </button>
+        <div class="dropdown-menu" id="revealMenu" role="menu">
+          <button type="button" data-action="reveal-square" role="menuitem">Reveal Square</button>
+          <button type="button" data-action="reveal-word" role="menuitem">Reveal Word</button>
+          <button type="button" data-action="reveal-puzzle" role="menuitem" class="danger">Reveal Puzzle</button>
+        </div>
+      </div>
+
+      <div class="dropdown">
+        <button type="button" class="tool-btn" id="clearMenuBtn" aria-haspopup="true" aria-expanded="false">
+          <span>Clear</span>
+          <svg class="chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
+        </button>
+        <div class="dropdown-menu" id="clearMenu" role="menu">
+          <button type="button" data-action="clear-word" role="menuitem">Clear Word</button>
+          <button type="button" data-action="clear-incomplete" role="menuitem">Clear Incomplete</button>
+          <button type="button" data-action="clear-puzzle" role="menuitem" class="danger">Clear Puzzle</button>
+          <div class="menu-sep"></div>
+          <button type="button" data-action="reset-timer" role="menuitem">Reset Timer</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolbar-group toolbar-right">
+      <button type="button" class="tool-btn icon-only" id="undoBtn" title="Undo (Ctrl/Cmd + Z)">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+      </button>
+      <button type="button" class="tool-btn icon-only" id="soundBtn" aria-pressed="true" title="Toggle sound effects">
+        <svg class="icon" id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+        <svg class="icon hidden" id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+      </button>
+      <button type="button" class="tool-btn icon-only" id="themeBtn" title="Toggle dark mode">
+        <svg class="icon" id="themeMoonIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon hidden" id="themeSunIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button type="button" class="tool-btn icon-only" id="settingsBtn" title="Settings & keyboard shortcuts">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l-.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main class="workspace" id="workspace">
+    <section class="board-col" aria-label="Crossword board">
+      <div class="grid-stage" id="gridStage">
+        <div class="grid-frame">
+          <div class="crossword-grid" id="gridContainer" role="grid" aria-label="Crossword grid" tabindex="0"></div>
+          <div class="pause-overlay hidden" id="pauseOverlay" role="dialog" aria-label="Game paused">
+            <div class="pause-card">
+              <div class="pause-eyebrow">TIMER PAUSED</div>
+              <h2>Take a breather.</h2>
+              <p id="pauseSummary">Your progress is saved.</p>
+              <button type="button" class="btn btn-primary" id="resumeBtn">Resume Puzzle</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="input-dock" id="inputDock">
+        <!-- Official NYT Blue Active Clue Bar -->
+        <div class="clue-bar" id="clueBar">
+          <button type="button" class="clue-nav-btn" id="prevClueBtn" aria-label="Previous clue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="clue-bar-main" id="clueBarMain" title="Tap to flip Across / Down · Swipe left/right for clues">
+            <span class="clue-badge" id="activeClueNum">1A</span>
+            <span class="clue-bar-text" id="activeClueText">Big chunks of concrete</span>
+            <span class="clue-len-badge" id="activeClueLen">5</span>
+          </div>
+          <button type="button" class="clue-nav-btn mobile-only" id="mobileCluesBtn" aria-label="All clues" title="Browse all clues">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><circle cx="4" cy="6" r="1.2" fill="currentColor"/><circle cx="4" cy="12" r="1.2" fill="currentColor"/><circle cx="4" cy="18" r="1.2" fill="currentColor"/></svg>
+          </button>
+          <button type="button" class="clue-nav-btn" id="nextClueBtn" aria-label="Next clue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Native-feel iOS/NYT Touch Keyboard -->
+        <div class="mobile-keyboard" id="mobileKeyboard" aria-label="On-screen keyboard">
+          <div class="kb-row">
+            <button type="button" class="kb-key" data-key="Q">Q</button>
+            <button type="button" class="kb-key" data-key="W">W</button>
+            <button type="button" class="kb-key" data-key="E">E</button>
+            <button type="button" class="kb-key" data-key="R">R</button>
+            <button type="button" class="kb-key" data-key="T">T</button>
+            <button type="button" class="kb-key" data-key="Y">Y</button>
+            <button type="button" class="kb-key" data-key="U">U</button>
+            <button type="button" class="kb-key" data-key="I">I</button>
+            <button type="button" class="kb-key" data-key="O">O</button>
+            <button type="button" class="kb-key" data-key="P">P</button>
+          </div>
+          <div class="kb-row kb-row-mid">
+            <button type="button" class="kb-key" data-key="A">A</button>
+            <button type="button" class="kb-key" data-key="S">S</button>
+            <button type="button" class="kb-key" data-key="D">D</button>
+            <button type="button" class="kb-key" data-key="F">F</button>
+            <button type="button" class="kb-key" data-key="G">G</button>
+            <button type="button" class="kb-key" data-key="H">H</button>
+            <button type="button" class="kb-key" data-key="J">J</button>
+            <button type="button" class="kb-key" data-key="K">K</button>
+            <button type="button" class="kb-key" data-key="L">L</button>
+          </div>
+          <div class="kb-row">
+            <button type="button" class="kb-key kb-action kb-flip" id="kbFlipBtn" data-key="FLIP" title="Toggle Across / Down">→</button>
+            <button type="button" class="kb-key" data-key="Z">Z</button>
+            <button type="button" class="kb-key" data-key="X">X</button>
+            <button type="button" class="kb-key" data-key="C">C</button>
+            <button type="button" class="kb-key" data-key="V">V</button>
+            <button type="button" class="kb-key" data-key="B">B</button>
+            <button type="button" class="kb-key" data-key="N">N</button>
+            <button type="button" class="kb-key" data-key="M">M</button>
+            <button type="button" class="kb-key kb-action kb-bksp" data-key="BACKSPACE" aria-label="Backspace">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desktop Side Clues / Mobile Slide-Up Tabbed Clues Sheet -->
+    <aside class="clues-col" id="cluesCol" aria-label="Crossword clues">
+      <div class="clues-drawer-header">
+        <div class="clues-tabs" role="tablist">
+          <button type="button" class="clues-tab active" data-clue-tab="across" role="tab">Across <span id="mobileAcrossCount"></span></button>
+          <button type="button" class="clues-tab" data-clue-tab="down" role="tab">Down <span id="mobileDownCount"></span></button>
+        </div>
+        <button type="button" class="btn-icon-close" id="closeCluesDrawerBtn" aria-label="Close clues">✕</button>
+      </div>
+      <div class="clues-columns">
+        <div class="clue-column" data-col-dir="across">
+          <div class="clue-col-head">
+            <h2>Across</h2>
+            <span class="clue-col-count" id="acrossCount">0 / 37</span>
+          </div>
+          <ol class="clue-list" id="acrossList"></ol>
+        </div>
+        <div class="clue-column" data-col-dir="down">
+          <div class="clue-col-head">
+            <h2>Down</h2>
+            <span class="clue-col-count" id="downCount">0 / 37</span>
+          </div>
+          <ol class="clue-list" id="downList"></ol>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Mobile Lifesaver / Tools Action Sheet -->
+  <div class="modal-backdrop sheet-backdrop hidden" id="mobileToolsSheet" role="dialog" aria-modal="true" aria-label="Puzzle tools">
+    <div class="sheet-card">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <div>
+          <strong id="sheetPuzzleTitle">Monday, December 21, 2026</strong>
+          <div class="sheet-sub" id="sheetPuzzleMeta">By Alessandro Zamora · Ed. Will Shortz · 0% filled</div>
+        </div>
+        <button type="button" class="btn-icon-close" data-close-modal="mobileToolsSheet" aria-label="Close">✕</button>
+      </div>
+
+      <div class="sheet-section">
+        <div class="sheet-label">CHECK</div>
+        <div class="sheet-btn-row">
+          <button type="button" class="sheet-btn" data-action="check-square">Square</button>
+          <button type="button" class="sheet-btn" data-action="check-word">Word</button>
+          <button type="button" class="sheet-btn" data-action="check-puzzle">Puzzle</button>
+        </div>
+      </div>
+
+      <div class="sheet-section">
+        <div class="sheet-label">REVEAL</div>
+        <div class="sheet-btn-row">
+          <button type="button" class="sheet-btn" data-action="reveal-square">Square</button>
+          <button type="button" class="sheet-btn" data-action="reveal-word">Word</button>
+          <button type="button" class="sheet-btn danger" data-action="reveal-puzzle">Puzzle</button>
+        </div>
+      </div>
+
+      <div class="sheet-section">
+        <div class="sheet-label">CLEAR & UNDO</div>
+        <div class="sheet-btn-row sheet-btn-row-4">
+          <button type="button" class="sheet-btn" data-action="undo">Undo</button>
+          <button type="button" class="sheet-btn" data-action="clear-word">Word</button>
+          <button type="button" class="sheet-btn" data-action="clear-incomplete">Mistakes</button>
+          <button type="button" class="sheet-btn danger" data-action="clear-puzzle">All</button>
+        </div>
+      </div>
+
+      <div class="sheet-toggles">
+        <label class="toggle-row">
+          <span>Autocheck Mode</span>
+          <input type="checkbox" id="sheetAutocheck">
+        </label>
+        <label class="toggle-row">
+          <span>Dark Mode</span>
+          <input type="checkbox" id="sheetDark">
+        </label>
+        <label class="toggle-row">
+          <span>Sound Effects</span>
+          <input type="checkbox" id="sheetSound" checked>
+        </label>
+        <label class="toggle-row">
+          <span>Skip Filled Squares</span>
+          <input type="checkbox" id="sheetSkipFilled" checked>
+        </label>
+        <label class="toggle-row">
+          <span>Jump to Next Clue</span>
+          <input type="checkbox" id="sheetJumpNext" checked>
+        </label>
+      </div>
+
+      <div class="sheet-footer-row">
+        <button type="button" class="btn btn-secondary full-w" data-action="reset-timer">Reset Timer</button>
+        <button type="button" class="btn btn-secondary full-w" id="sheetSnapshotBtn">Share Snapshot</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Play Together (Live Co-op) Modal -->
+  <div class="modal-backdrop hidden" id="coopModal" role="dialog" aria-modal="true" aria-labelledby="coopModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-eyebrow">LIVE MULTIPLAYER CO-OP</span>
+          <h2 id="coopModalTitle">Play Together</h2>
+        </div>
+        <button type="button" class="btn-icon-close" data-close-modal="coopModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <label class="field-label" for="playerNameInput">Your Name & Cursor Color</label>
+        <div class="name-row">
+          <input type="text" id="playerNameInput" class="text-input" maxlength="16" placeholder="e.g. Adi" autocomplete="off">
+          <div class="color-swatches" id="colorSwatches" aria-label="Pick cursor color"></div>
+        </div>
+
+        <div id="coopDisconnectedView">
+          <div class="coop-grid">
+            <div class="coop-panel">
+              <h3>Start a Room</h3>
+              <p>Create a shared room and share the link. Letters & live cursors sync across phones instantly.</p>
+              <button type="button" class="btn btn-primary full-w" id="createRoomBtn">Create Live Room</button>
+            </div>
+            <div class="coop-panel">
+              <h3>Join a Room</h3>
+              <p>Enter the 4-character room code shared by a friend.</p>
+              <div class="join-row">
+                <input type="text" id="joinCodeInput" class="text-input code-input" maxlength="6" placeholder="CODE" autocomplete="off" spellcheck="false">
+                <button type="button" class="btn btn-secondary" id="joinRoomBtn">Join</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-divider"><span>or share without a live room</span></div>
+          <button type="button" class="btn btn-ghost full-w" id="shareSnapshotBtn">Copy Board Snapshot Link</button>
+        </div>
+
+        <div id="coopConnectedView" class="hidden">
+          <div class="room-banner">
+            <div>
+              <span class="room-label">ROOM CODE</span>
+              <div class="room-code" id="roomCodeDisplay">----</div>
+            </div>
+            <span class="room-status-pill" id="roomStatusPill">Live</span>
+          </div>
+
+          <div class="share-actions">
+            <button type="button" class="btn btn-primary" id="copyInviteBtn">Copy Invite Link</button>
+            <button type="button" class="btn btn-secondary hidden" id="nativeShareBtn">Share…</button>
+          </div>
+
+          <div class="room-players-wrap">
+            <div class="room-label">SOLVERS IN ROOM</div>
+            <ul class="room-players" id="roomPlayersList"></ul>
+          </div>
+
+          <button type="button" class="btn btn-danger-outline full-w" id="leaveRoomBtn">Leave Room</button>
+        </div>
+
+        <p class="coop-status-msg" id="coopStatusMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Victory Modal -->
+  <div class="modal-backdrop hidden" id="victoryModal" role="dialog" aria-modal="true" aria-labelledby="victoryTitle">
+    <div class="modal-card victory-card">
+      <div class="victory-star" id="victoryStar" aria-hidden="true">★</div>
+      <span class="modal-eyebrow" id="victoryEyebrow">GOLD STAR SOLVE</span>
+      <h2 id="victoryTitle">Puzzle Solved!</h2>
+      <p class="victory-sub" id="victorySub">Monday, December 21, 2026 · By Alessandro Zamora</p>
+
+      <div class="victory-stats">
+        <div class="stat-box">
+          <span class="stat-label">TIME</span>
+          <strong id="victoryTime">04:12</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">ASSISTS</span>
+          <strong id="victoryAssists">0</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">SQUARES</span>
+          <strong id="victorySquares">189</strong>
+        </div>
+      </div>
+
+      <p class="victory-note" id="victoryNote"></p>
+
+      <div class="victory-actions">
+        <button type="button" class="btn btn-primary" id="shareResultBtn">Share Result</button>
+        <button type="button" class="btn btn-secondary" id="playNextPuzzleBtn">Try Dec 14 Monday</button>
+        <button type="button" class="btn btn-ghost" data-close-modal="victoryModal">Admire Grid</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Almost There Modal -->
+  <div class="modal-backdrop hidden" id="almostModal" role="dialog" aria-modal="true" aria-labelledby="almostTitle">
+    <div class="modal-card compact-card">
+      <span class="modal-eyebrow">SO CLOSE</span>
+      <h2 id="almostTitle">Almost there!</h2>
+      <p>Every square is filled, but at least one square isn’t quite right yet. Keep hunting, or check the puzzle to spot the slip.</p>
+      <div class="victory-actions">
+        <button type="button" class="btn btn-primary" id="almostCheckBtn">Highlight Mistakes</button>
+        <button type="button" class="btn btn-secondary" data-close-modal="almostModal">Keep Looking</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings & Shortcuts Modal (Desktop) -->
+  <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="modal-eyebrow">PREFERENCES</span>
+          <h2 id="settingsTitle">Settings & Shortcuts</h2>
+        </div>
+        <button type="button" class="btn-icon-close" data-close-modal="settingsModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="settings-list">
+          <label class="toggle-row">
+            <span>Skip filled squares when typing</span>
+            <input type="checkbox" id="optSkipFilled" checked>
+          </label>
+          <label class="toggle-row">
+            <span>Jump to next clue after finishing a word</span>
+            <input type="checkbox" id="optJumpNext" checked>
+          </label>
+          <label class="toggle-row">
+            <span>Sound effects</span>
+            <input type="checkbox" id="optSound" checked>
+          </label>
+          <label class="toggle-row">
+            <span>Dark mode</span>
+            <input type="checkbox" id="optDark">
+          </label>
+          <label class="toggle-row">
+            <span>Always show on-screen keyboard</span>
+            <input type="checkbox" id="optForceKb">
+          </label>
+        </div>
+
+        <h3 class="shortcuts-title">Keyboard Shortcuts</h3>
+        <div class="shortcuts-grid">
+          <div><kbd>Space</kbd> Flip Across / Down</div>
+          <div><kbd>Tab</kbd> Next incomplete clue</div>
+          <div><kbd>Shift</kbd>+<kbd>Tab</kbd> Previous clue</div>
+          <div><kbd>↑ ↓ ← →</kbd> Move / turn direction</div>
+          <div><kbd>.</kbd> Toggle Pencil mode</div>
+          <div><kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>Z</kbd> Undo edit</div>
+          <div><kbd>Backspace</kbd> Clear & step back</div>
+          <div><kbd>Esc</kbd> Close menu / modal</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="puzzles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
